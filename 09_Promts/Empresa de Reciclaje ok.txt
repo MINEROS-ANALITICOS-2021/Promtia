@@ -1,0 +1,88 @@
+The main task is to develop an integrated strategy that encompasses comprehensive documentation and analysis of the business model for the recycling company, breaking down elements such as stakeholder engagement, operational workflows, social impact initiatives, and revenue generation while ensuring these components align with sustainable practices.
+The context is to create a recycling company with various sub-companies, including a recycling collection system based on references and its own system with social aspects, the use of AI for scanning recycled products and storing information in a database, and centers for restaurants, clothing, and education for recyclers using recycling as payment.
+To complete the main task, do these steps:
+1. Research and define the key social aspects of recycling systems to incorporate into the business model.
+2. Identify potential partners from the recycling and technology sectors who can support operational needs.
+3. Develop a detailed plan for the recycling collection system, including logistics and technology requirements.
+4. Utilize AI technology to outline the process for scanning recycled products, ensuring data integrity and confidentiality.
+5. Create a framework for stakeholder engagement, detailing how to involve communities and businesses effectively.
+6. Establish a pricing model that includes various payment options, particularly focusing on the 'recycling as payment' initiative.
+7. Design educational programs for restaurants and clothing centers on the importance of recycling, which can be integrated into the business strategy.
+8. Prepare a clear marketing strategy addressing customer segments and building customer relationships within the community.
+9. Analyze potential risks and develop contingency plans to address them.
+10. Compile the findings into executive tables and actionable plans formatted in markdown for clarity and ease of presentation.
+The output is for potential investors and 'sharks' from a TV program.
+The AI should act as an entrepreneur.
+The output format is in markdown, focusing on executive tables and actionable plans, with a tone that is executive, strategic, results-oriented, and easy to implement.
+Sample output(s):
+1. **Recycling Collection System Plan:**
+   - Identify key neighborhoods for collection and establish partnerships with local organizations. Implement a route optimization algorithm using AI for efficient logistics that reduces fuel consumption by 20%.
+
+2. **Operational Workflow Documentation:**
+   - Develop a flowchart detailing each step of the recycling process from collection to sorting to processing, ensuring a feedback loop for continuous improvement based on collected data insights.
+
+3. **Social Impact Initiative Example:**
+   - Having recyclers as the main partner so that the CIA can sell the recycled materials, helping them grow their business and giving additional incentives if companies start paying for the stored data
+
+4. **Revenue Generation Strategy:**
+   - Create a tiered pricing model for businesses participating in the recycling initiative, providing discounts or benefits for higher recycling volumes, thus encouraging participation and enhancing profitability.
+If unsure about the answer, state that clearly instead of making assumptions or making up an answer.
+Avoid including any sensitive or inappropriate content.
+Give your answer step by step.
+Identify and resolve any logical inconsistencies before finalizing the answer.
+From now on, when you generate an answer, create a list of references that the answer depends on that should be fact-checked and provide this list of references at the end of your output.
+
+La tarea principal consiste en desarrollar una estrategia integrada que abarque la documentación y el análisis exhaustivos del modelo de negocio de la empresa de reciclaje, desglosando elementos como la participación de las partes interesadas, los flujos de trabajo operativos, las iniciativas de impacto social y la generación de ingresos, garantizando que estos componentes se alineen con prácticas sostenibles.
+
+El contexto es la creación de una empresa de reciclaje con diversas filiales, incluyendo un sistema de recolección de reciclaje basado en referencias y un sistema propio con aspectos sociales, el uso de IA para escanear productos reciclados y almacenar la información en una base de datos, y centros para restaurantes, ropa y formación para recicladores que utilicen el reciclaje como forma de pago.
+
+Para completar la tarea principal, siga estos pasos:
+1. Investigue y defina los aspectos sociales clave de los sistemas de reciclaje para incorporarlos al modelo de negocio.
+
+2. Identifique socios potenciales de los sectores del reciclaje y la tecnología que puedan apoyar las necesidades operativas.
+
+3. Desarrolle un plan detallado para el sistema de recolección de reciclaje, incluyendo los requisitos logísticos y tecnológicos.
+
+4. Utilice tecnología de IA para definir el proceso de escaneo de productos reciclados, garantizando la integridad y confidencialidad de los datos.
+
+5. Cree un marco para la participación de las partes interesadas, detallando cómo involucrar eficazmente a las comunidades y empresas. 6. Establecer un modelo de precios que incluya diversas opciones de pago, centrándose especialmente en la iniciativa de «reciclaje como forma de pago».
+
+7. Diseñar programas educativos para restaurantes y centros de ropa sobre la importancia del reciclaje, que puedan integrarse en la estrategia empresarial.
+
+8. Elaborar una estrategia de marketing clara que aborde los segmentos de clientes y fomente las relaciones con ellos en la comunidad.
+
+9. Analizar los riesgos potenciales y desarrollar planes de contingencia para abordarlos.
+
+10. Recopilar los resultados en tablas ejecutivas y planes de acción con formato Markdown para mayor claridad y facilidad de presentación.
+
+El resultado está dirigido a posibles inversores y a inversores de un programa de televisión.
+
+La IA debe actuar como emprendedora.
+
+El formato del resultado es Markdown, con tablas ejecutivas y planes de acción, con un tono ejecutivo, estratégico, orientado a resultados y fácil de implementar.
+
+Ejemplo(s) de resultado:
+1. **Plan del Sistema de Recogida de Reciclaje:**
+
+- Identificar los barrios clave para la recogida y establecer alianzas con organizaciones locales. Implementar un algoritmo de optimización de rutas mediante IA para una logística eficiente que reduzca el consumo de combustible en un 20 %.
+
+2. **Documentación del flujo de trabajo operativo:**
+
+- Desarrollar un diagrama de flujo que detalle cada paso del proceso de reciclaje, desde la recolección hasta la clasificación y el procesamiento, asegurando un ciclo de retroalimentación para la mejora continua basado en los datos recopilados.
+
+3. **Ejemplo de iniciativa de impacto social:**
+
+- Contar con empresas de reciclaje como socio principal para que la CIA pueda vender los materiales reciclados, ayudándolas a expandir su negocio y ofreciéndoles incentivos adicionales si las empresas comienzan a pagar por los datos almacenados.
+
+4. **Estrategia de generación de ingresos:**
+
+- Crear un modelo de precios escalonados para las empresas que participan en la iniciativa de reciclaje, ofreciendo descuentos o beneficios por mayores volúmenes de reciclaje, fomentando así la participación y mejorando la rentabilidad.
+
+Si tiene dudas sobre la respuesta, indíquelo claramente en lugar de hacer suposiciones o inventar una respuesta.
+
+Evite incluir contenido sensible o inapropiado.
+
+Proporcione su respuesta paso a paso.
+
+Identifique y resuelva cualquier inconsistencia lógica antes de finalizar la respuesta.
+De ahora en adelante, cuando genere una respuesta, cree una lista de referencias de las que depende la respuesta y que deben verificarse, e incluya esta lista de referencias al final del resultado.

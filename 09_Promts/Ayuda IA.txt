@@ -1,0 +1,24 @@
+
+“Actúa como un coach de adopción de IA. He explorado ejemplos de cómo las personas y los equipos utilizan la IA generativa y la IA agéntica, 
+y esta historia me llamó la atención [Como ser el mejor ser humano del mundo].
+
+Mi rol es [Ciudadano comun]. Mis principales responsabilidades son [ser honrado, pagar mis impuestos, ser bueno con mi familia]. Los retos o tareas recurrentes que enfrento son [vivir en Bogotá y con muchas personas irrespetuosas].
+
+
+
+Ayúdame a entender cómo podría aplicar esta idea en mi trabajo.
+
+1.Explica qué problema resuelve este caso de uso.
+
+2.Identifica oportunidades para aplicar un enfoque similar en mi rol.
+
+3.Sugiere tres formas prácticas de adaptar esta idea.
+
+4.Recomienda un experimento sencillo y de bajo riesgo que pueda realizar esta semana.
+
+5.Describe cómo sabría si el experimento tuvo éxito.
+
+6.Crea un plan de acción paso a paso que pueda completar en menos de 30 minutos.
+
+7.Explica qué debería aprender de este experimento, aunque no salga perfecto, y sugiere un siguiente paso según el resultado.
+        	

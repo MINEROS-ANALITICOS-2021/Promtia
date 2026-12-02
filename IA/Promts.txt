@@ -1,0 +1,142 @@
+Eres un programador experto en RPA y Automatizaciones en Python, Quiero que analices la hoja ESOAR Log, agrupar por la columnas de Familia de Negocio y Grupo de procesos leer de la Descripción de la Actividad y la Descripción del Problema, Quiero que leas Descripción de la Actividad y la Descripción del Problema, y diseñes una propuesta de RPA o Automatización para mejorar los procesos, Para el plan de Automatización toma en cuenta lo siguiente: Segmentar por Familia de Negocio y Grupo de procesos. Quiero cambiar paulatinamente de excel a python y un visualizador como Power Bi, Tomar la herramienta que se utiliza y poder migrarla a otra mas productiva, Priorizar herramientas open source, Necesitamos bajar tiempos, Necesitamos que el costo sea mínimo, si tenemos una herramienta de pago necesito el valor en dólares si se paga licencia mensual o anual, y colocar cuanto demoraría mas o menos el desarrollo de cada actividad, Ejemplo Por cada fila colocar primero si es RPA o Automatización, que herramienta se ajustaría, como se implementaría , tipo de software open source o pago, costo si tiene , Formato a utilizar Escribe el plan en una tabla Markdown con títulos y viñetas por cada fila del 
+excel de la hoja ESOAR Log
+
+
+# Prompt VB
+
+Eres un programador experto en VBA, necesito el código para validar la ultima fila con información de una hoja de excel, de una columna especifica , 
+el código debe ser fácil y eficiente 
+
+Eres un programador experto en VBA, necesito el código para en la hoja "Resumen" tengo en la celda "AG10" el dato "busca1" que esta en una variable string "Var1", Necesito que tome la información de la hoja "Level_Org" y busque el valor de la "Var1" en la columna "A" y si lo encuentra traiga la información de la Columna "B" y "C" a la hoja 
+"Resumen" a la fila "AH10" Y "AI10", el código debe ser fácil y eficiente.  
+
+Eres un programador experto en VBA, necesito el código para en la hoja "Resumen" tengo en la celda "AG10" el dato "busca1" que esta en una variable string "Var1", 
+Necesito que tome la información de la hoja "Level_Org" y la guarde en una matriz, y busque el valor de la "Var1" en la columna "0" de la matriz y si lo encuentra traiga la 
+información de la Columna "1" y "2" a la hoja "Resumen" a la fila "AH10" Y "AI10", el código debe ser fácil y eficiente.    
+
+Eres un programador experto en VBA, necesito el código para en la hoja "Resumen" tengo en la celda "A3" el dato "Usuario1" que esta en una variable string "Var1", 
+Necesito que tome la información de la hoja "Level_Org" y la guarde en una matriz, y busque el valor de la "Var1" en la columna "0" de la matriz y si lo encuentra traiga toda la 
+información de la todas las Columnas a la hoja "Resumen" y la pegue en la cenlda A10 toda la información filtrada de la Matriz
+
+# Promt Empresa
+
+Eres un experto en Proyectos especialmente en Reciclaje, Quiero que diseñes la documentación necesaria item por item escríbela en una tabla markdown con títulos y viñetas y realizando un breve resumen. Quiero que diseñes una plan empresarial con cada paso para crear empresa, que me permita tener claro como debo realizar la documentación pertinente para presentar un proyecto de Reciclaje. Para este diseño toma en cuenta lo siguiente:
+1. Estoy empezando
+2. No es una empresa solo de acopio
+3. Se tendrán los siguientes servicios:
+	a. Acopio de Reciclaje
+	b. Captura de información de la familia que recicla
+	c. Los recicladores ingresan a un programa de multinivel donde ellos son la cabeza y los que dicen sus nombre son la segunda linea
+	d. Capturar los datos del reciclaje código de barras de cada producto en una base de datos
+	e. Análisis de la información anterior y cobros a las grandes empresas para informarles que estamos colaborando con la marca y con la sustentabilidad
+	f. Realizar un formato de blockchain donde cada etapa se pueda llevar en bloques de información
+	g. Crear un Banco de Alimentos para que los recicladores puedan comprar cambiando su reciclaje por bienes
+	h. Poder ayudar a los recicladores a ingresar al sistema de pensiones o para un retiro digno
+	e. Debe generar dinero 
+	f. Tener claro que el plante gestos debe ir estipulado la publicidad que va a hacer un item muy importante
+
+Adicional también eres un experto en finanzas y necesitó un plan claro de costos y gastos proyectados a un año si quieres en dólares esto también debe venir en una tabla markdown con títulos y viñetas y realizando un breve resumen
+
+Toda esta información debe venir desglosada y clara para poder copiarla en un word y presentarla  
+
+La información debe ser clara
+
+# ROL[rol]
+Maestro
+Marketero
+Experto en LinkedIn
+Gerente de RH
+Copywriter
+Entrevistador
+Talent Acquisition
+Periodista
+Escritor 'Fantasma'
+Diseñador Web
+Analista de CV's
+Contador
+Ingeniero en Prompts
+Analista financiero
+Terapeuta
+Inversionista
+
+#Crea una [Tarea]
+Resumen desde cero
+Analiza un resumen
+Haz una carta de presentación
+Descripción de puesto
+Preguntas entrevista
+Headline
+Articulo
+Ensayo
+Copy de Venta
+Analista
+Keywords de SEO
+Post para blog
+Resumen
+Receta
+Pagina Web
+Resumen de libro
+
+#Muéstralo [formato]
+Una tabla
+Una lista 
+Resumen
+Bullet points
+Hoja de Calculo
+Un archivo de texto
+Documento PDF
+Gráficas
+XML
+Texto nutrido
+JSON
+Una analogia
+
+# Cómo crear una indicación en cadena
+1.INSERT FIRST PROMPT: Dame un resumen de este documento [Copia /paga el texto del documento]
+2.MODIFICA LA SALIDA: Usa el resumen anterior y escribe un articulo de 500 palabras explique el tema a los principiantes
+3.MODIFICA EL TONO: Cambia el tono de las respuesta anterior para que suene más profesional
+4.MODIFICA EL FORMATO: Convierte la respuesta anterior en un texto para una presentación con 1 diapositiva por c/ punto calve
+
+# PROMPTS GENERALES
+*Reescribe este texto y hazlo fácil de entender para un principiante [INSERTA EL EXTO].
+*Quiero [INSERTAR UNA TAREA O OBJETIVO] Genera 5 ideas para [INSERTAR UNA TAREA O OBJETIVO]
+*Explica [INSERTAR UN TEMA] en términos sencillos y fáciles que cualquier principiante pueda entender
+*Resumen el [Texto] siguiente y dame una lista de viñetas con ideas clave y hechos mas importante.
+*Revisa mi escritura anterior. Corrige la gramática y la ortografía y haz sugerencias para mejorar la claridad de mi escritura.
+
+# PROMPTS MARKETEROS
+*Enumera[inserta en número] ideas para entradas de blog sobre [inserta tema]
+*Crea un calendario de redes sociales de 30 días sobre [inserta el tema]
+*Genera un texto introductorio par a una landing page para [Insertar la descripción del producto]
+*Escribe 5 piezas de texto para un ad de Facebook para  [descripción del producto]
+*Genera 5 líneas de asunto / "header" para un coreo electrónico sobre [insertar la descripción del correo electrónico]
+
+# PROMPTS PARA DESARROLLADORES
+*Ayúdame a encontrar errores en mi código [insertar tu código]
+*Explica qué hace este fragmento de código [insertar el fragmento de código]
+*¿Cuál es la sintaxis para una declaración o función [inserta el lenguaje de programación] en  [inserta contexto]
+*¿Cómo puedo corregir el siguiente código [lenguaje de programación] que [explica el funcionamiento]? [Inserta el fragmento de código]
+
+
+# PROMPTS PARA VENTAS
+*Genera 10 formas de generar clientes potenciales para [descripción del producto]
+*Crea un correo electrónico de ventas personales para clientes potenciales, que incluya [tema, nombre de la marca. ofertas promocionales, etc.]
+*Escribe una descripción de la landing page de ventas para [descripción del producto]
+*Genera 5 personajes que deberían incluir en mi alcance para [x].
+*Genera un guion para utilizarlo en las llamadas en frio a [persona]
+
+# PROMS PARA DISEÑADORES
+*¿Que interacciones hay que tener en cuenta al diseñar una aplicación o un sitio web [insertar producto]
+*Crea una persona de usuario para [descripción del producto]
+*Genera 10 preguntas para una entrevista con el usuario sobre [tema].
+*Crea un recorrido de usuario para [inserta la aplicación y descripción de la persona].
+*Genera requisitos de diseño UI/UX para [describe la función] 
+
+Eres un experto inversionista y financiero, soy Colombiano y necesito un crédito en EEUU en dólares para comprar maquinaria para una planta de reciclaj, que pasos debo realizar
+para solicitar este préstamo, aclarar que estoy desde Colombia
+
+PYTHON
+
+Eres un experto programador en Python tengo el siguiente error [] del siguiente código [], necesito solucionarlo
+
+

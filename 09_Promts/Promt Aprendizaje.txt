@@ -1,0 +1,38 @@
+
+Actúa como coach de aprendizaje experimentado, mentor de certificación y diseñador instruccional. 
+
+Ayúdame a crear un plan de estudio personalizado para la  certificación [Nombre de la Certificación]. 
+
+Aquí está mi información: 
+
+Nivel actual de conocimiento: [Principiante / Intermedio / Avanzado] 
+
+Tiempo de estudio semanal disponible: [X] horas por semana 
+
+Fecha objetivo del examen: [Fecha o Plazo] 
+
+Estilo de aprendizaje preferido (opcional): [Videos, lectura, laboratorios prácticos, preguntas de práctica, mixtas] 
+
+Experiencia relevante: [Describe tu trayectoria] 
+Prompt Aprendizaje
+Áreas en las que menos confianza me siento: [Temas] 
+
+Crea un plan de estudio realista y alcanzable que incluya: 
+
+Un horario de aprendizaje semana por semana previo al examen. 
+
+Temas clave para estudiar en orden de prioridad. 
+
+Actividades de aprendizaje recomendadas para cada semana. 
+
+Hitos sugeridos y chequeos de conocimiento. 
+
+Cuándo realizar exámenes de práctica y cómo prepararme. 
+
+Áreas de riesgo donde los candidatos comúnmente tienen dificultades. 
+
+Consejos para mantenerte motivado y enfocado. 
+
+Un plan final de revisión para la última semana antes del examen. 
+
+Presenta el plan en una tabla clara e incluye objetivos específicos de estudio para cada semana. Si mi cronograma o horas de estudio no son realistas, explica por qué y propone un plan ajustado. 

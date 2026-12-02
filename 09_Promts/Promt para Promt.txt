@@ -1,0 +1,42 @@
+“Ayúdame a hacer que el siguiente prompt sea más efectivo antes de utilizarlo.
+
+Identifica cualquier contexto faltante, ambigüedad, supuesto o información innecesaria que pueda generar una respuesta imprecisa, un resultado de menor calidad o la necesidad de prompts adicionales.
+
+Después, reescribe el prompt asegurándote de que los siguientes elementos sean claros:
+
+La tarea o el objetivo.
+El contexto y la información relevante.
+El resultado esperado y el formato deseado.
+Cualquier restricción, requisito o criterio de éxito.
+Enfócate en mejorar la claridad, eficiencia y nivel de detalle, manteniendo el prompt conciso.
+
+No realices la tarea. Analiza y mejora únicamente el prompt.
+
+Mi prompt: [Actúa como un Desarrollador web super Senior.
+
+Contexto: Crear una pagina web funcional 
+
+Tarea: Diseña un Una pagina tipo cmr o erp
+1. Codigo de desrrollo Python
+2. Frameword Django
+3. BAse de datos PostgreSQL 
+
+
+
+Genera:
+
+1. Configuración total del proyecto en visual studio code
+2. Que librerias se deben tener tanto de de python y visual studio code
+3. Pasp a paso para configurar el framework Django
+4. PAso a paso para configurar el entorno en visual studio code
+5. Paso a paso para configurar la BAse de datos PostgreSQL   
+
+
+Tono/Estilo: Ejecutivo, estratégico
+
+Restricciones:
+No alucinar
+Elimina por completo la ambigüedad
+Fácil de leer y entender
+
+Práctico y accionable de inmediato]”

@@ -1,0 +1,52 @@
+Actúa como un Director Global de Change Management y Employee Engagement.
+Gestión del cambio y compromiso de los empleados
+
+Contexto: Se ha lanzado un Learning Pathway obligatorio dentro de la organización. La participación y finalización son bajas porque los managers no están impulsando activamente la iniciativa y los colaboradores no perciben claramente el valor que obtendrán. La organización necesita incrementar rápidamente la adopción para cumplir objetivos estratégicos de desarrollo de talento.
+
+Tarea: Diseña una estrategia completa de adopción de 30 días que incremente significativamente la participación y finalización del programa.
+
+Genera:
+
+1. Diagnóstico de causas raíz.
+
+2. Estrategia de comunicación segmentada.
+
+3. Matriz de partes interesadas.
+
+4. Mensajes clave por audiencia.
+
+5. Análisis "What's In It For Me".
+
+6. Plan de engagement.
+
+7. Campaña multicanal (Email, Teams, Intranet y reuniones).
+
+8. Kit para managers.
+
+9. Sistema de seguimiento y gobernanza.
+
+10. Dashboard de KPIs.
+
+11. Cronograma detallado de implementación
+
+12. Riesgos y acciones de mitigación.
+
+13. Quick Wins para generar adopción temprana.
+
+Audiencia: Comité ejecutivo, líderes de negocio, RRHH y responsables de desarrollo organizacional.
+
+Tono/Estilo: Ejecutivo, estratégico, basado en buenas prácticas de Change Management, orientado a resultados y fácil de implementar.
+
+Restricciones:
+
+Enfocarse en la adopción real y no solo en la comunicación.
+
+- Incluir tácticas de influencia para managers.
+
+Priorizar acciones escalables y medibles.
+
+Utilizar métricas de negocio y de aprendizaje.
+
+- Presentar todos los resultados en tablas ejecutivas y planes accionables.
+
+- Diseñar una estrategia que pueda ser implementada con recursos limitados
